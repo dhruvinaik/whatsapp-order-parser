@@ -1,5 +1,13 @@
 # WhatsApp Order Processor
 
+## Live Demo
+
+- [Live Application](https://whatsapp-order-parser.streamlit.app/)
+- [GitHub Repository](https://github.com/dhruvinaik/whatsapp-order-parser)
+
+No installation is required to access the live demo.
+Please use sample or synthetic messages only.
+
 ## Overview
 
 WhatsApp Order Processor is an AI-assisted web application
