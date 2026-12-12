@@ -194,8 +194,7 @@ should not be interpreted as production accuracy.
 
 ## AI Tools Used
 
-ChatGPT was used as a development assistant for project
-planning, code generation, debugging, documentation and
+ChatGPT was used as a development assistant for project,debugging, documentation and
 implementation guidance.
 
 Google Gemini was integrated into the application for
