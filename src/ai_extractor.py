@@ -67,6 +67,21 @@ def extract_order(message):
     16. Do not omit instructions such as "urgent",
         "deliver before Saturday" or "send tomorrow".
     17. Do not invent delivery instructions.
+    18. Understand Hindi, Hinglish and voice note transcripts.
+19. Convert Hindi number words into numeric quantities.
+    Examples: ek = 1, do = 2, teen = 3,
+    chaar = 4, paanch = 5.
+20. Normalize explicitly mentioned product sizes.
+    Examples:
+    - paanch kilo wala = 5kg
+    - ek kilo wala = 1kg
+    - aadha kilo wala = 500g
+    - do litre wala = 2L
+21. Keep product size separate from order quantity.
+22. Remove conversational filler words from product names.
+23. Never assume a product size that is not mentioned.
+24. If a product variant is ambiguous, preserve the
+    product name without guessing its size.
 
     Classify message_type as one of:
 
