@@ -1,0 +1,12 @@
+sku,product,base_unit,pack1_name,pack1_factor,pack2_name,pack2_factor
+P01,Parle-G 80g,packet,peti/carton,48,,
+P02,Sugar (loose),kg,,,,
+P03,Maggi 70g,packet,dozen,12,case,96
+P04,Coca-Cola 750ml,bottle,case,24,,
+P05,Amul Butter 100g,pack,,,,
+P06,Tata Salt 1kg,pack,,,,
+P07,Surf Excel 500g,pack,,,,
+P08,Surf Excel 1kg,pack,,,,
+P09,Good Day 75g,packet,carton,48,,
+P10,Thums Up 2L,bottle,case,9,,
+P11,Aashirvaad Atta 5kg,bag,,,,
